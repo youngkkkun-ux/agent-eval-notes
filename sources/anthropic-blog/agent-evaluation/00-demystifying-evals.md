@@ -226,11 +226,3 @@ Eval 的本质价值：把隐性知识（直觉、感觉）转化为显性知识
 Eval 分数不可直接信任，eval 本身也需要被评估。Opus 4.5 在 CORE-Bench 初始得分 42%，发现是 grader bug + 任务歧义 + scaffold 限制共同导致，修复后跳至 95%。
 
 ---
-
-## 关联
-
-**knowledge/concepts/** 中的补充：
-- 01-what-is-eval · 02-grader-design · 03-metrics · 04-agent-types · 06-nondeterminism · 07-holistic-methods
-
-**sources/papers/** 中提到的 benchmark：
-- τ-Bench（pass^k 的出处）· SWE-Bench Verified · BrowseComp · WebArena
